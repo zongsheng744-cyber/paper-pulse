@@ -1,0 +1,12 @@
+title: "PaperPulse"
+subtitle: "Your automated daily research radar, powered by GitHub Actions."
+max_papers_per_topic: 5
+days_lookback: 2
+
+topics:
+  - name: "Foundation Models"
+    query: 'all:"foundation model" OR all:"large language model"'
+  - name: "AI Agents"
+    query: 'all:"ai agent" OR all:"autonomous agent"'
+  - name: "AI for Science"
+    query: 'all:"scientific discovery" OR all:"machine learning" AND all:"science"'

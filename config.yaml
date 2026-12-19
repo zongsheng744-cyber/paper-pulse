@@ -1,5 +1,5 @@
 title: "PaperPulse"
-subtitle: "Your automated daily research radar, powered by GitHub Actions."
+subtitle: "Your automated daily research radar."
 max_papers_per_topic: 5
 days_lookback: 2
 

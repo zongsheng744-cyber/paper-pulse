@@ -1,45 +1,40 @@
 <div align="center">
-  <h1>PaperPulse</h1>
-  <p><b>A zero-server, template-ready daily research radar powered by GitHub Actions.</b></p>
-  <p>
-    <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
-    <img src="https://img.shields.io/badge/Powered_by-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-    <img src="https://img.shields.io/badge/API_Key-Not_Required-10B981?style=flat-square" alt="No API Key Needed" />
-  </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0ea5e9&height=170&section=header&text=PaperPulse&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Zero-Server%20Daily%20Research%20Radar%20Powered%20by%20GitHub%20Actions&descAlignY=60&descSize=16&animation=fadeIn" alt="PaperPulse Banner" /><p>
+<a href="https://github.com/zongsheng744-cyber/paper-pulse/actions/workflows/daily.yml">
+<img src="https://github.com/zongsheng744-cyber/paper-pulse/actions/workflows/daily.yml/badge.svg" alt="Daily Update Status" />
+</a>
+<a href="https://github.com/zongsheng744-cyber/paper-pulse/stargazers">
+<img src="https://img.shields.io/github/stars/zongsheng744-cyber/paper-pulse?style=flat-square&color=f59e0b" alt="GitHub Stars" />
+</a>
+<a href="https://github.com/zongsheng744-cyber/paper-pulse/network/members">
+<img src="https://img.shields.io/github/forks/zongsheng744-cyber/paper-pulse?style=flat-square&color=38bdf8" alt="GitHub Forks" />
+</a>
+<a href="https://github.com/zongsheng744-cyber/paper-pulse/commits/main">
+<img src="https://img.shields.io/github/last-commit/zongsheng744-cyber/paper-pulse?style=flat-square&color=10b981" alt="Last Commit" />
+</a>
+<a href="LICENSE">
+<img src="https://img.shields.io/badge/License-MIT-6366f1?style=flat-square" alt="MIT License" />
+</a>
+</p><p>
+<a href="https://github.com/zongsheng744-cyber/paper-pulse/generate">
+<img src="https://img.shields.io/badge/%F0%9F%9A%80_Use_This_Template-238636?style=for-the-badge" alt="Use This Template" />
+</a>
+<a href="https://zongsheng744-cyber.github.io/paper-pulse/">
+<img src="https://img.shields.io/badge/%F0%9F%8C%90_Live_Demo-2563eb?style=for-the-badge" alt="Live Demo" />
+</a>
+<a href="https://github.com/zongsheng744-cyber/paper-pulse/stargazers">
+<img src="https://img.shields.io/badge/%E2%AD%90_Star_This_Repo-f59e0b?style=for-the-badge" alt="Star This Repo" />
+</a>
+</p>
+</div>Track any research field in 30 seconds. Define your topics in a single config.yaml, and PaperPulse automatically fetches the latest preprints every day, updates this README, and publishes a fast, searchable, mobile-friendly web site on GitHub Pages—with zero servers and zero API keys.✨ FeaturesFeatureDescriptionDomain-AgnosticWorks for AI, physics, biology, math, finance, or any field supported by arXivZero-Server & FreeRuns entirely on GitHub Actions and hosts on GitHub Pages at $0 costNo API Key NeededFetches live metadata straight from the official arXiv API out of the boxModern Web UISearchable, filterable static site with dark/light toggle, topic counts & direct PDF links1-Click TemplateFork or click Use this template, edit config.yaml, and you're live⚙️ How It Worksflowchart LR
+    A["config.yaml<br/>(Your Topics)"] --> B["GitHub Actions<br/>(Daily Cron)"]
+    B --> C["arXiv API<br/>(Fetch Preprints)"]
+    C --> D["README.md<br/>(Daily Digest)"]
+    C --> E["GitHub Pages<br/>(Searchable Web UI)"]
+🚀 Quick Start (30 Seconds)Click Use This Template to create your own copy.Edit config.yaml to replace the default topics with your own arXiv search queries.Enable permissions & hosting:Settings → Actions → General → Workflow permissions → select Read and write permissions → Save.Settings → Pages → Deploy from a branch → branch main, folder /docs → Save.Open Actions → Update PaperPulse → Run workflow to publish your first digest immediately.📰 Latest Digest<!-- PAPERS:START -->
+Run the workflow once to populate your first daily digest.
+<!-- PAPERS:END --><div align="center">
+<br />
+<p>If PaperPulse saves you time during your literature review, consider giving it a ⭐!</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1d4ed8,100:0f172a&height=100&section=footer" alt="Footer" />
 </div>
-
-Define **any** research topics in `config.yaml`. PaperPulse fetches the latest preprints every day, updates this README, and publishes a clean searchable web page via GitHub Pages—completely free and automated.
-
-### Quick Start (30 Seconds)
-
-1. Click **Use this template** to create your own repository.
-2. Edit `config.yaml` with your own topics and arXiv queries.
-3. Enable **Settings → Actions → General → Read and write permissions**, and turn on **Settings → Pages** (Deploy from branch `main`, folder `/docs`).
-
-### Latest Digest
-
-<!-- PAPERS:START -->
-_Last updated: 2026-12-19 14:14 UTC_
-
-### Foundation Models
-- **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](http://arxiv.org/abs/2612.29448v1)** — *Connor Dunlop, Pinar Yanardag* (2026-12-17)
-- **[DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](http://arxiv.org/abs/2612.29442v1)** — *Xin Zhou, Zongchuang Zhao, Zhibo Yang et al.* (2026-12-17)
-- **[Training Thermodynamic Language Models for Code by Semantic Mutational Learning](http://arxiv.org/abs/2612.29391v1)** — *Sai T. Reddy, Evangelos Stamkopoulos, Théo Schifferli et al.* (2026-12-17)
-- **[CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion](http://arxiv.org/abs/2612.29373v1)** — *Xiyuan Wei, Siqi Guo, Fahim Ahmed Zaman et al.* (2026-12-17)
-- **[Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](http://arxiv.org/abs/2612.29327v1)** — *Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev et al.* (2026-12-17)
-
-### AI Agents
-- **[FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](http://arxiv.org/abs/2612.29424v1)** — *Qingle Liu, Chunyu Liu, Wenyi Li et al.* (2026-12-17)
-- **[PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?](http://arxiv.org/abs/2612.29306v1)** — *Alan Zhu, Joseph E. Gonzalez* (2026-12-17)
-- **[Coordinating AI Agent Emergency Shutdowns](http://arxiv.org/abs/2612.29291v1)** — *Leon Staufer, Sam Boger, Oskar Galeev et al.* (2026-12-17)
-- **[What Should Students of Machine Learning Still Learn?](http://arxiv.org/abs/2612.28743v1)** — *Jörg Frochte* (2026-12-17)
-- **[MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge](http://arxiv.org/abs/2612.28644v1)** — *Weidi Luo, Tianao Song, Hao Li et al.* (2026-12-17)
-
-### AI for Science
-- **[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)** — *Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.* (2026-12-17)
-- **[Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)** — *Andreas Bjerregaard, Ole Winther* (2026-12-17)
-- **[Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1)** — *Zehao Chen, Guojun Liu* (2026-12-17)
-- **[Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1)** — *Eliot Xing, Eric Heiden, Miles Macklin* (2026-12-17)
-- **[Executable annotations of SAE features](http://arxiv.org/abs/2612.29416v1)** — *Aditya N. Singh* (2026-12-17)
-
-<!-- PAPERS:END -->

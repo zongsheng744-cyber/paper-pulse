@@ -47,8 +47,36 @@
 ### ⚙️ How It Works
 
 ```mermaid
+%%{init: {'flowchart': {'curve': 'basis', 'nodeSpacing': 36, 'rankSpacing': 52}}}%%
 flowchart LR
-    A["config.yaml<br/>(Your Topics)"] --> B["GitHub Actions<br/>(Daily Cron)"]
-    B --> C["arXiv API<br/>(Fetch Preprints)"]
-    C --> D["README.md<br/>(Daily Digest)"]
-    C --> E["GitHub Pages<br/>(Searchable Web UI)"]
+    subgraph IN["1 · Configure"]
+        direction TB
+        A("📝 <b>config.yaml</b><br/>Topics & Queries")
+    end
+
+    subgraph AUTO["2 · Zero-Server Engine"]
+        direction TB
+        B("⚡ <b>GitHub Actions</b><br/>Daily Cron · Python")
+        C[("📚 <b>arXiv API</b><br/>Live Preprint Feed")]
+        B -->|"Query"| C
+    end
+
+    subgraph OUT["3 · Instant Publishing"]
+        direction TB
+        D("📰 <b>README.md</b><br/>Daily Digest")
+        E("🌐 <b>GitHub Pages</b><br/>Searchable Web UI")
+    end
+
+    A -->|"Trigger"| B
+    C -->|"Auto-Commit"| D
+    C -->|"Build HTML"| E
+
+    style IN fill:#0f172a12,stroke:#64748b,stroke-dasharray: 4 4,stroke-width:1.5px,color:#334155
+    style AUTO fill:#2563eb12,stroke:#3b82f6,stroke-dasharray: 4 4,stroke-width:1.5px,color:#1d4ed8
+    style OUT fill:#10b98112,stroke:#10b981,stroke-dasharray: 4 4,stroke-width:1.5px,color:#047857
+
+    style A fill:#1e293b,stroke:#475569,stroke-width:2px,color:#f8fafc
+    style B fill:#1d4ed8,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+    style C fill:#0284c7,stroke:#38bdf8,stroke-width:2px,color:#ffffff
+    style D fill:#059669,stroke:#34d399,stroke-width:2px,color:#ffffff
+    style E fill:#7c3aed,stroke:#a78bfa,stroke-width:2px,color:#ffffff

@@ -1,12 +1,61 @@
 title: "PaperPulse"
-subtitle: "Your automated daily research radar."
-max_papers_per_topic: 5
-days_lookback: 2
+subtitle: "Automated 7-Day Research Radar Across Life, AI, Physical & Earth Sciences"
+max_papers_per_topic: 50
+days_lookback: 7
 
 topics:
-  - name: "Foundation Models"
+  # --- AI & Computing ---
+  - name: "Foundation Models & LLMs"
     query: 'all:"foundation model" OR all:"large language model"'
-  - name: "AI Agents"
-    query: 'all:"ai agent" OR all:"autonomous agent"'
+  - name: "AI Agents & Reasoning"
+    query: 'all:"ai agent" OR all:"autonomous agent" OR all:"chain-of-thought"'
+  - name: "Computer Vision & 3D"
+    query: 'all:"diffusion model" OR all:"3d reconstruction" OR all:"vision-language"'
   - name: "AI for Science"
-    query: 'all:"scientific discovery" OR all:"machine learning" AND all:"science"'
+    query: 'all:"ai for science" OR all:"scientific discovery" OR all:"neural operator"'
+
+  # --- Life Sciences & Biomedicine ---
+  - name: "Genomic Foundation Models"
+    query: 'all:"dna language model" OR all:"genomic foundation" OR all:"protein language model"'
+  - name: "Structural Biology"
+    query: 'all:"structural biology" OR all:"protein structure" OR all:"alphafold"'
+  - name: "Protein & Antibody Design"
+    query: 'all:"protein design" OR all:"de novo design" OR all:"antibody design"'
+  - name: "Immunology"
+    query: 'all:"immunology" OR all:"immune" OR all:"T cell" OR all:"antibody"'
+  - name: "Microbiology & Microbiome"
+    query: 'all:"microbiome" OR all:"microbiota" OR all:"microbiology"'
+  - name: "Virology"
+    query: 'all:"virology" OR all:"viral" OR all:"virus evolution"'
+  - name: "HIV & Antivirals"
+    query: 'all:"HIV" OR all:"HIV-1" OR all:"antiretroviral"'
+  - name: "Host-Pathogen Interactions"
+    query: 'all:"host-pathogen" OR all:"viral entry" OR all:"immune evasion"'
+  - name: "RNA-seq & Transcriptomics"
+    query: 'all:"RNA-seq" OR all:"transcriptomics" OR all:"differential expression"'
+  - name: "Single-Cell & Spatial Omics"
+    query: 'all:"scRNA-seq" OR all:"single-cell" OR all:"spatial transcriptomics"'
+  - name: "Long-Read Sequencing"
+    query: 'all:"nanopore" OR all:"long-read sequencing" OR all:"PacBio"'
+  - name: "RNA Biology & Epigenetics"
+    query: 'all:"RNA editing" OR all:"RNA structure" OR all:"epitranscriptomics"'
+
+  # --- Public Health, Climate & Environment ---
+  - name: "Public Health & Epidemiology"
+    query: 'all:"public health" OR all:"epidemiology" OR all:"disease surveillance"'
+  - name: "Digital Health & Infodemiology"
+    query: 'all:"digital health" OR all:"social media health" OR all:"infodemiology"'
+  - name: "Climate Change"
+    query: 'all:"climate change" OR all:"global warming" OR all:"extreme heat"'
+  - name: "Environmental Health"
+    query: 'all:"environmental health" OR all:"air pollution" OR all:"heatwave mortality"'
+
+  # --- Physical, Engineering & Cross-Disciplinary ---
+  - name: "Quantum Computing"
+    query: 'all:"quantum computing" OR all:"quantum error correction" OR all:"qubit"'
+  - name: "Robotics & Embodied AI"
+    query: 'all:"robotics" OR all:"embodied ai" OR all:"manipulation policy"'
+  - name: "Materials & Clean Energy"
+    query: 'all:"materials discovery" OR all:"battery" OR all:"photovoltaics"'
+  - name: "Astrophysics & Cosmology"
+    query: 'all:"exoplanet" OR all:"cosmology" OR all:"black hole"'
